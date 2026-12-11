@@ -23,7 +23,8 @@
 | 审稿 effort | `model_reasoning_effort="xhigh"` 已写入 `~/.codex/config.toml`，`codex exec` 返回 OK（备份 `config.toml.bak-effort-20261102`） | 2026-11-02 |
 | web 模型鉴权 | **已解**：model 列表有 API-key 与 account 两组同名条目；选 account 侧（本次 Flash 1017）后会话可用。API-key 侧仍 401，不要选它 | 2026-11-02 |
 | web → codex 闭环 | `mcp__codex__codex` 返回 threadId `01a19836-8632-7c60-8b33-0040dbb055ca` + `OK`；`codex-reply` 同 threadId 返回 `SECOND`（web 63999 实跑） | 2026-11-02 |
-| `threadId` 多轮 | **未验证**（同上，且首轮未拿到 threadId） | 待办 P-16 |
+| `threadId` 多轮 | **已闭环**：`codex` 返回 threadId，`codex-reply` 用同一 threadId 续答拿到 `SECOND`（桥侧 `01a197bc…` 2026-11-01；web 侧 `01a19836…` 2026-11-02） | `docs\BACKLOG.md` P-16 已关闭（2026-11-01）；本表上方两行 |
+| ↑ 该行 2026-12-11 更正 | 本行原先写「未验证 / 待办 P-16」，与同表第 22、25 行及 BACKLOG P-16 冲突；冲突原文曾被当成「P-16 还没验」的依据引用，故就地更正并保留痕迹 | 2026-12-11 复核 |
 
 ## 回滚
 
